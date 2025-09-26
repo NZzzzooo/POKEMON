@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon - Zone de Jeu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header  -->
+  <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/1200px-International_Pok%C3%A9mon_logo.svg.png" alt="Logo Pokémon" class="logo">
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Collection</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Main  -->
+    <main>
+        <div class="bienvenue">
+            <h1>Zone de Jeu Pokémon</h1>
+            <p>Choisis ton activité !</p>
+        </div>
+
+        <!-- Section des activités -->
+        <div class="activites">
+            <!-- Combat -->
+            <div class="activite">
+                <div class="icone">⚔️</div>
+                <h3>Combat Pokémon</h3>
+                <p>Affronte d'autres dresseurs !</p>
+                <button class="btn-jouer">Commencer un combat</button>
+            </div>
+
+            <!-- Collection -->
+            <div class="activite">
+                <div class="icone">📚</div>
+                <h3>Ma Collection</h3>
+                <p>Voir mes cartes Pokémon</p>
+                <button class="btn-jouer">Voir ma collection</button>
+            </div>
+
+            <!-- Échange -->
+            <div class="activite">
+                <div class="icone">🔄</div>
+                <h3>Échange de Cartes</h3>
+                <p>Échange avec tes amis</p>
+                <button class="btn-jouer">Échanger</button>
+            </div>
+        </div>
+
+        <!-- Pokémon actuel -->
+        <div class="pokemon-actuel">
+            <h2>Ton meilleur Pokémon</h2>
+            <div class="pokemon-card">
+                <img src="dracaufeu.png" alt="Dracaufeu">
+                <div class="info">
+                    <h3>Dracaufeu</h3>
+                    <p>Type: Feu</p>
+                    <p>Niveau:3</p>
+                    <p>PV: 130/130</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer  -->
+    <footer>
+        <div class="formulaire">
+            <h3>Inscrivez-vous</h3>
+            <input type="text" placeholder="Nom">
+            <input type="email" placeholder="Email">
+            <input type="date" placeholder="Date de naissance">
+        </div>
+        
+        <div class="reseaux-sociaux">
+            <h3>Suivez-nous</h3>
+        </div>
+    </footer>
+</body>
+</html>
